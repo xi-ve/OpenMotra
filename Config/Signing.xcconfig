@@ -1,0 +1,8 @@
+// Default open-source signing & bundle identifier settings.
+// For personal device signing, copy Config/LocalSigning.xcconfig.example
+// to Config/LocalSigning.xcconfig (gitignored) and fill in your Team ID and bundle IDs.
+OPENMOTRA_TEAM_ID =
+OPENMOTRA_IOS_BUNDLE_ID = org.openmotra.app
+OPENMOTRA_WATCH_BUNDLE_ID = org.openmotra.app.watchkitapp
+
+#include? "LocalSigning.xcconfig"

@@ -1,0 +1,14 @@
+Date,Workout Name,Exercise Name,Set Order,Weight (lbs),Reps,Set Type,Rest Seconds,Auto Detected,Notes
+2026-12-10 08:30:00,"Push Day, Heavy",Bench Press,1,135,10,Warmup,60,true,"Easy warmup"
+2026-12-10 08:33:00,"Push Day, Heavy",Bench Press,2,185,8,Working,120,true,
+2026-12-10 08:37:00,"Push Day, Heavy",Bench Press,3,185,8,Working,120,true,
+2026-12-10 08:42:00,"Push Day, Heavy",Incline DB Press,1,65,10,Working,90,true,
+2026-12-10 08:48:00,"Push Day, Heavy",DB Lateral Raise,1,20,15,Working,60,true,
+2026-12-10 08:53:00,"Push Day, Heavy",Tricep Rope Pushdown,1,55,12,Dropset,60,true,"Burnout"
+2026-12-12 09:00:00,Pull Strength,Wide Grip Lat Pulldown,1,140,10,Working,90,true,
+2026-12-12 09:05:00,Pull Strength,Pendlay Row,1,155,8,Working,120,true,
+2026-12-12 09:12:00,Pull Strength,Face Pulls,1,45,15,Working,60,true,
+2026-12-12 09:18:00,Pull Strength,My Custom Cable Pull,1,50,12,Working,75,false,"Custom movement preserved"
+2026-12-14 10:00:00,Leg Day,Back Squat,1,225,5,Working,180,true,"Felt solid"
+2026-12-14 10:12:00,Leg Day,RDL,1,185,10,Working,120,true,
+2026-12-14 10:20:00,Leg Day,DB Bulgarian Split Squat,1,45,10,Working,90,true,

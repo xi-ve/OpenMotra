@@ -1,0 +1,4 @@
+// Copy this file to Config/LocalSigning.xcconfig (gitignored) to sign with your Apple Developer Team.
+OPENMOTRA_TEAM_ID = YOUR_APPLE_TEAM_ID
+OPENMOTRA_IOS_BUNDLE_ID = com.example.openmotra
+OPENMOTRA_WATCH_BUNDLE_ID = com.example.openmotra.watchkitapp

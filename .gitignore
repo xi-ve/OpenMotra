@@ -1,0 +1,57 @@
+# Signing, personal exports, and archived packages
+Config/LocalSigning.xcconfig
+*.ipa
+*.xlsx
+*.xcarchive
+*.dSYM.zip
+*.dSYM
+*.p12
+*.cer
+*.mobileprovision
+GoogleService-Info.plist
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode & SwiftPM
+build/
+.build/
+.swiftpm/
+DerivedData*/
+*.xcuserdata/
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+# Python / ML Pipeline
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+ml-pipeline/data/
+ml-pipeline/artifacts/
+ml-pipeline/models_v4/
+ml-pipeline/models_v5/
+*.ckpt
+*.pt
+*.onnx
+*.mlmodelc/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example

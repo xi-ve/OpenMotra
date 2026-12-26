@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>OpenMotra · 3D Dual Apple Watch Biomechanical IMU Simulator</title>
+<link rel="stylesheet" href="/studio.css" />
+</head>
+<body>
+<div class="app">
+  <!-- LEFT SIDEBAR -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-title"><span class="brand-dot"></span>OpenMotra Sim</div>
+      <span class="badge" id="modelBadge">50 Hz · Dual Watch</span>
+    </div>
+    <div class="controls-scroll">
+      <div class="section">
+        <div class="section-title">Exercise (<span id="exCount">709</span>) <span id="catBadge" style="color:var(--cyan)"></span></div>
+        <input type="text" id="exerciseSearch" class="search-input" placeholder="Search 700+ exercises or hard negatives…" />
+        <select id="exerciseSelect"></select>
+        <div class="ex-desc" id="exerciseDesc"></div>
+        <div class="row-2">
+          <button class="btn primary" id="btnRegen">🎲 Random Human</button>
+          <button class="btn" id="btnNextReal">Real Sample ↻</button>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Set &amp; Tempo</div>
+        <div class="slider-row">
+          <div class="slider-head"><span>Reps</span><span class="slider-val" id="v_reps">10</span></div>
+          <input type="range" id="s_reps" min="3" max="20" step="1" value="10" />
+        </div>
+        <div class="slider-row">
+          <div class="slider-head"><span>Base Tempo (s/rep)</span><span class="slider-val" id="v_tempo_s">2.3 s</span></div>
+          <input type="range" id="s_tempo_s" min="1.1" max="4.5" step="0.1" value="2.3" />
+        </div>
+        <div class="slider-row">
+          <div class="slider-head"><span>Concentric Ratio</span><span class="slider-val" id="v_concentric_ratio">40%</span></div>
+          <input type="range" id="s_concentric_ratio" min="0.28" max="0.60" step="0.02" value="0.40" />
+        </div>
+        <div class="slider-row">
+          <div class="slider-head"><span>Tempo Jitter</span><span class="slider-val" id="v_tempo_jitter">10%</span></div>
+          <input type="range" id="s_tempo_jitter" min="0" max="0.30" step="0.02" value="0.10" />
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Humanization &amp; Physics</div>
+        <div class="slider-row">
+          <div class="slider-head"><span>Fatigue Slowdown</span><span class="slider-val" id="v_fatigue_slowdown">28%</span></div>
+          <input type="range" id="s_fatigue_slowdown" min="0" max="0.70" step="0.02" value="0.28" />
+        </div>
+        <div class="slider-row">
+          <div class="slider-head"><span>Fatigue ROM Decay</span><span class="slider-val" id="v_fatigue_rom_decay">8%</span></div>
+          <input type="range" id="s_fatigue_rom_decay" min="0" max="0.25" step="0.01" value="0.08" />
+        </div>
+        <div class="slider-row">
+          <div class="slider-head"><span>Load Tremor (4–12 Hz)</span><span class="slider-val" id="v_load_tremor">35%</span></div>
+          <input type="range" id="s_load_tremor" min="0" max="1.0" step="0.05" value="0.35" />
+        </div>
+        <div class="slider-row">
+          <div class="slider-head"><span>Watch Strap Wobble</span><span class="slider-val" id="v_strap_wobble">25%</span></div>
+          <input type="range" id="s_strap_wobble" min="0" max="1.0" step="0.05" value="0.25" />
+        </div>
+        <div class="slider-row">
+          <div class="slider-head"><span>Mount Tilt Offset</span><span class="slider-val" id="v_mount_offset_deg">6°</span></div>
+          <input type="range" id="s_mount_offset_deg" min="0" max="20" step="1" value="6" />
+        </div>
+        <div class="slider-row">
+          <div class="slider-head"><span>L/R Asymmetry</span><span class="slider-val" id="v_bilateral_asymmetry">30%</span></div>
+          <input type="range" id="s_bilateral_asymmetry" min="0" max="1.0" step="0.05" value="0.30" />
+        </div>
+        <div class="slider-row">
+          <div class="slider-head"><span>Weight-Stack Clank</span><span class="slider-val" id="v_stack_clank">45%</span></div>
+          <input type="range" id="s_stack_clank" min="0" max="1.0" step="0.05" value="0.45" />
+        </div>
+        <div class="slider-row">
+          <div class="slider-head"><span>Real Sensor Noise</span><span class="slider-val" id="v_sensor_noise">35%</span></div>
+          <input type="range" id="s_sensor_noise" min="0" max="1.0" step="0.05" value="0.35" />
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Apple Watch Wear &amp; Trail</div>
+        <div class="toggle-row">
+          <label><input type="checkbox" id="cb_left_crown_left" /> Left Watch: Crown Left</label>
+        </div>
+        <div class="toggle-row">
+          <label><input type="checkbox" id="cb_right_crown_left" checked /> Right Watch: Crown Left</label>
+        </div>
+        <div class="toggle-row">
+          <label><input type="checkbox" id="cb_trail_speed" /> Color Trail by Speed</label>
+        </div>
+        <div class="slider-row">
+          <div class="slider-head"><span>Motion Trail Length</span><span class="slider-val" id="v_trail_s">2.4 s</span></div>
+          <input type="range" id="s_trail_s" min="0.4" max="6.0" step="0.2" value="2.4" />
+        </div>
+      </div>
+    </div>
+    <div class="sidebar-foot">
+      <button class="btn" id="btnExportCSV">⬇ Export CSV</button>
+      <button class="btn" id="btnExportJSON">⬇ Export JSON</button>
+    </div>
+  </aside>
+
+  <!-- RIGHT WORKSPACE -->
+  <main class="main">
+    <div class="top-row">
+      <!-- 3D VIEWPORT -->
+      <div class="viewport-wrap">
+        <canvas id="canvas3d"></canvas>
+        <div class="loading-pill" id="loadingPill">Simulating 200 Hz kinematics + Neural CoreML…</div>
+        <div class="vp-overlay-top">
+          <div class="cam-bar">
+            <button class="cam-btn active" data-cam="iso">3/4 View</button>
+            <button class="cam-btn" data-cam="front">Front</button>
+            <button class="cam-btn" data-cam="side">Side</button>
+            <button class="cam-btn" data-cam="top">Top</button>
+            <button class="cam-btn" data-cam="watches">Watches</button>
+          </div>
+          <div class="watch-legend">
+            <div class="pill"><span class="dot-l"></span>Left Watch</div>
+            <div class="pill"><span class="dot-r"></span>Right Watch</div>
+          </div>
+        </div>
+        <div class="vp-playback">
+          <button class="btn primary" id="btnPlay" style="min-width:68px">⏸ Pause</button>
+          <select id="speedSelect" style="width:66px;padding:4px 6px">
+            <option value="0.25">0.25×</option>
+            <option value="0.5">0.5×</option>
+            <option value="1" selected>1.0×</option>
+            <option value="1.5">1.5×</option>
+            <option value="2">2.0×</option>
+          </select>
+          <input type="range" id="scrub" class="scrub" min="0" max="100" value="0" />
+          <div class="time-readout" id="timeReadout">0.00 / 0.00 s</div>
+        </div>
+      </div>
+
+      <!-- LIVE NEURAL + SIM-TO-REAL PANEL -->
+      <aside class="eval-panel">
+        <div class="eval-card">
+          <div class="eval-header"><span id="repHeaderLabel">Neural Rep Counter</span><span id="gtRepsBadge" style="color:var(--green)">GT: --</span></div>
+          <div class="kpi-grid">
+            <div class="kpi">
+              <div class="kpi-label" style="color:var(--cyan)" id="kpiLabelL">Left Watch</div>
+              <div class="kpi-val" id="kpiRepL">--</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi-label" style="color:var(--amber)" id="kpiLabelR">Right Watch (Canon)</div>
+              <div class="kpi-val" id="kpiRepR">--</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="eval-card">
+          <div class="eval-header"><span id="clsHeaderLeft">Classifier · Left Watch</span><span id="seedLabel">seed 42</span></div>
+          <div id="predsLeft"></div>
+        </div>
+
+        <div class="eval-card">
+          <div class="eval-header"><span id="clsHeaderRight">Classifier · Right Watch</span><span style="color:var(--amber)">mirrored</span></div>
+          <div id="predsRight"></div>
+        </div>
+
+        <div class="eval-card">
+          <div class="eval-header"><span>Sim vs Real Human IMU</span><span id="realDsBadge" style="color:var(--purple)">--</span></div>
+          <table class="stat-table" id="simRealTable">
+            <thead><tr><th>Metric</th><th>Sim L</th><th>Sim R</th><th>Real</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </aside>
+    </div>
+
+    <!-- BOTTOM SYNCHRONIZED 50 HZ IMU WAVEFORMS -->
+    <section class="charts-wrap">
+      <div class="charts-toolbar">
+        <div class="mode-tabs" id="chartModeTabs">
+          <button class="cam-btn active" data-mode="left">Left Watch</button>
+          <button class="cam-btn" data-mode="right_raw">Right Watch (Raw)</button>
+          <button class="cam-btn" data-mode="right_canon">Right Watch (Canonical)</button>
+          <button class="cam-btn" data-mode="dual_overlay">Left vs Right Overlay</button>
+          <button class="cam-btn" data-mode="real_compare">Sim vs Real Human</button>
+        </div>
+        <div class="axis-legend">
+          <span class="ax-chip"><span class="ax-line" style="background:#ef4444"></span>X</span>
+          <span class="ax-chip"><span class="ax-line" style="background:#22c55e"></span>Y</span>
+          <span class="ax-chip"><span class="ax-line" style="background:#38bdf8"></span>Z</span>
+          <span class="ax-chip"><span class="ax-line" style="background:#a855f7"></span><span id="densityLegendLabel">Neural Rep Density</span></span>
+          <span class="ax-chip" style="color:#f59e0b">┆ Rep Peak</span>
+        </div>
+      </div>
+      <div class="charts-body">
+        <canvas id="chartsCanvas"></canvas>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="/renderer3d.js"></script>
+<script src="/charts.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

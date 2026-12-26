@@ -1,0 +1,943 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		079403AC53798FACB1759F7A /* OpenRepCounter.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = 2810C367495ABB796219F67E /* OpenRepCounter.mlpackage */; };
+		0B781AC180E44887706CE8F4 /* ExerciseDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 294DFDB4DF749A67ED958488 /* ExerciseDetailSheet.swift */; };
+		188D1AD50A13087BF151CC93 /* MotraExerciseCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCBC0C4DB7C5F100C30C65BC /* MotraExerciseCard.swift */; };
+		18DD0D8F674AC4D269F54D57 /* FeedTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CA5EAB7BC5B8E1BEA310939 /* FeedTabView.swift */; };
+		1D1DF7554B0376A9D53F5F15 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E04B77B30EBCC66BFD154F61 /* Assets.xcassets */; };
+		24BB50ED7A9F3B6702A6EDC9 /* PlateCalculatorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D72B7D4B16CC51A5AF80848B /* PlateCalculatorSheet.swift */; };
+		24EC803C90E14FF53836E9FA /* OpenMotraWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2476A2454C544F1944FFECB /* OpenMotraWatchApp.swift */; };
+		26255716B64677C71D6C4A48 /* WatchPhoneSyncClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FB2BE10BB96B76EA30899DC /* WatchPhoneSyncClient.swift */; };
+		26DBAD4B2B98E205214195D3 /* AnatomicalBodyGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1FDAA8B7220C217E3F1D068 /* AnatomicalBodyGeometry.swift */; };
+		2DFF091D385E113E5FFFB5B6 /* WatchMotionWorkoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80147584D9DA154258310473 /* WatchMotionWorkoutManager.swift */; };
+		300B363F74FDD3CE4279331A /* DevicesAndSensorsSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F5E682336C16F1D65CE45E /* DevicesAndSensorsSettingsView.swift */; };
+		31762429C3458E3BF0D5E9F0 /* SampleWorkoutFixtures.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10215FC0DF5ADE4890E3FDEF /* SampleWorkoutFixtures.swift */; };
+		3543B24460C99F6EA26C583B /* AppState+HealthKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B5886B5E2A1DCD4CA91B41D /* AppState+HealthKit.swift */; };
+		3573D42B99A0EE0E40437B47 /* GymAndCustomExerciseSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39EC3A4543D7701A25F3DD35 /* GymAndCustomExerciseSheets.swift */; };
+		3723721A29115AD34639A362 /* AppState+Portability.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9345A81A6B9B036843D57B2 /* AppState+Portability.swift */; };
+		3CA39ED2699976448498279E /* PerceivedExertionSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0715CB1C626772E0EB190B32 /* PerceivedExertionSheet.swift */; };
+		3DCD5ED71E3E33E77103B430 /* WatchRestTimerController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7765700A3E30B9887880AE9D /* WatchRestTimerController.swift */; };
+		3F4F58BD589F5CF9A98A6CB4 /* DataPortabilitySettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E4966EAEAA7905886450B45 /* DataPortabilitySettingsView.swift */; };
+		42A00B67E3530F06037ACA66 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA8E5672FC906EA22F746111 /* AppState.swift */; };
+		43BFCC2F3135A5E0415E843E /* OpenMotraDomain in Frameworks */ = {isa = PBXBuildFile; productRef = 595C38D43D631BD95D9DF466 /* OpenMotraDomain */; };
+		454F81D3ECE8EDF58C6B2BEF /* GenerateWorkoutSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B979D7EC8034DFAC8F2FAAF4 /* GenerateWorkoutSheet.swift */; };
+		484AE6E91D155F22DA3D7507 /* OpenRepCounter.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = 2810C367495ABB796219F67E /* OpenRepCounter.mlpackage */; };
+		48D2117F2BFA2052561AB2A5 /* WorkoutSettingsSubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFBAE0E1F438647C0C038087 /* WorkoutSettingsSubView.swift */; };
+		4DDCBB620CFCA1167EBCAD32 /* ExerciseTrendsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B3800260D4788BE4E2A4BE4 /* ExerciseTrendsSheet.swift */; };
+		5550561BCEDA2010BE410750 /* RecoveryReadinessView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22F4B7A705EDA0F34ED76CD1 /* RecoveryReadinessView.swift */; };
+		578EDFD395D97ECA3828AF3B /* WearableBridge in Frameworks */ = {isa = PBXBuildFile; productRef = 6BFB61972E32DCAD74C9A093 /* WearableBridge */; };
+		5C659401637EFCABC4BD52BF /* MotraGlassChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 186663A7FC81B150F6F114DE /* MotraGlassChrome.swift */; };
+		5E2D3044175D645DD123BD09 /* WorkoutSummarySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5501E75337C772E5028C3C /* WorkoutSummarySheet.swift */; };
+		5F6920B60B868F175233E05C /* WorkoutDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33B8F452169D3C2810085C3A /* WorkoutDetailSheet.swift */; };
+		61F5E92D8368B684CEA3C4E1 /* WatchSyncCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D240A3FFF526BE42D144208D /* WatchSyncCoordinator.swift */; };
+		629DA35D2B81467D090B4AA6 /* IOSDebugHarness.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8DB2404ADA4B0FBDCB9A76A /* IOSDebugHarness.swift */; };
+		6A715A65A79777775C6C930C /* MyWeekCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AFA7216EFB99E96B81954BC /* MyWeekCard.swift */; };
+		6BC8B6BBF2914E2616E56B9B /* WatchEffortAndSummarySheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 691EE8014123B34E452BAF0D /* WatchEffortAndSummarySheets.swift */; };
+		6BE2DD96079D76FC61AE5F27 /* WearableBridge in Frameworks */ = {isa = PBXBuildFile; productRef = AA7AFC13008872B18D0D3A48 /* WearableBridge */; };
+		74D5EA4A1765C0BF749CDE8D /* SavedTemplatesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DE6A78A592183F2BDF44D4D /* SavedTemplatesView.swift */; };
+		753C94CE5D9AC3BB994AB24E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C00D8D4D742C9694E4723DD3 /* Assets.xcassets */; };
+		7555A776AB68C15A5F4741CC /* WatchLauncherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4021929C513785ABE74971E7 /* WatchLauncherView.swift */; };
+		7720EA6EC553BD44A4EC01C7 /* AnatomicalBodyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC752B90BF3631260C23ED75 /* AnatomicalBodyView.swift */; };
+		77395F8E31EBC7D951FA5FEB /* OpenMotraIOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95F399B8D9D62D608D85A0BD /* OpenMotraIOSApp.swift */; };
+		77F8282CA5B15681A64D7EFB /* WatchWorkoutSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = D69780C64712CDF1F367E097 /* WatchWorkoutSheets.swift */; };
+		7A162A111196DAF36D571719 /* SettingsRootSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 993669773E40DEC490565BD2 /* SettingsRootSheet.swift */; };
+		7BEA14E305CD800B0210E9AF /* TrendsTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F147DA0D3C71441772C3EBC /* TrendsTabView.swift */; };
+		7F6EEEF1AD8325BC6529DBAB /* ExerciseKinematicPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79B00699763E4C462EB37BC9 /* ExerciseKinematicPlayer.swift */; };
+		80170B3DF875CD749763227C /* OpenMotraDomain in Frameworks */ = {isa = PBXBuildFile; productRef = E9B60DFBF0815858E946C3FD /* OpenMotraDomain */; };
+		861697541E203FC594F7FAB8 /* AppState+ActiveWorkout.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9C23386DF71A44E76B3D711 /* AppState+ActiveWorkout.swift */; };
+		894944151656C03A422C61F5 /* AppState+WatchLiveSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E7A4E4DA61271452E9E3B3E /* AppState+WatchLiveSync.swift */; };
+		8DF03FE70F010CEB4BA3B2D9 /* TrendsInsightsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38DAFEBB63AE84BDC08E5EB1 /* TrendsInsightsSection.swift */; };
+		8EA1291FE5596273DB9D4BEE /* FitnessProfileSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61186B2B1DE894154ABFAE21 /* FitnessProfileSheet.swift */; };
+		950F82988F66AB6754677364 /* WatchHealthWorkoutController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A575927A368AAED996FCEAB /* WatchHealthWorkoutController.swift */; };
+		9798B25A05B2261D5F3D07C8 /* ExerciseBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4208283AFB1C1AD9BAA55FE /* ExerciseBrowserView.swift */; };
+		9DEBB9C86C01763C82F79F69 /* ActiveWorkoutComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144B12FE8E6F0AFDBBCFAD07 /* ActiveWorkoutComponents.swift */; };
+		A25C3458A303ABBA689E9846 /* WatchMotionWorkoutManager+Sync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F86F1E52EECC0D24C534FC8 /* WatchMotionWorkoutManager+Sync.swift */; };
+		A4EEB4B6D01D0136DAE89193 /* WatchIMUSensorPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABEE50D0CF4186834DB648F3 /* WatchIMUSensorPipeline.swift */; };
+		A62819023E74587AB249F8A0 /* RestAudioFeedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA72F707FA961EE2CC6B123A /* RestAudioFeedback.swift */; };
+		A891A9034F456B6D2B719CE1 /* MotraTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB483EB25F8C852D3C3B8B13 /* MotraTheme.swift */; };
+		A9301113B9611D8A85DB4DAD /* CalendarHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 862317A6B0FA0AA397754B31 /* CalendarHistoryView.swift */; };
+		AC2A150CC4B6B0724154E850 /* TemplateEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1225C6BFAD560AE854DA3AB3 /* TemplateEditorSheet.swift */; };
+		B88F00A36087579BB67C0949 /* WorkoutTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 126B4EF5DAF121B1BF76CD63 /* WorkoutTabView.swift */; };
+		BB4CDCBEC1AF0B84BD31487F /* WatchActionButtonIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12E2DEAF0D4D62BF4A80E360 /* WatchActionButtonIntents.swift */; };
+		BE3B0F00B564BA3C72C1968E /* GymsAndCustomExercisesViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962FC5D9DA7097C796675C37 /* GymsAndCustomExercisesViews.swift */; };
+		C7620C01872494A9EA9D7AD1 /* HealthKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8519841F2E34E9E3B9C975BD /* HealthKitManager.swift */; };
+		CA5CC23926F41123BB1E667B /* OpenExerciseClassifier.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = 050C83104C5746BD50D7B55E /* OpenExerciseClassifier.mlpackage */; };
+		CC1EEE284AC98209C62724E9 /* YouAccountTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C8C4E3A370857E9CD79D9FF /* YouAccountTabView.swift */; };
+		D0FD73271E633E078693718F /* WatchDebugHarness.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845C0F241797AC1F8C9268C6 /* WatchDebugHarness.swift */; };
+		D2192FC0E86E566832B041D7 /* WatchRestHistogramView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D106BEA1913DC0E397089EA7 /* WatchRestHistogramView.swift */; };
+		D78F35E50608019236CE5192 /* WatchActiveWorkoutPager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ED5BCDC9FF443B445E3C886 /* WatchActiveWorkoutPager.swift */; };
+		DBC7892EF6A89806CC9A5F21 /* ActiveWorkoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DDFBA69A7C29D098B169356 /* ActiveWorkoutView.swift */; };
+		E0CD95BE50B7B13EFDA48FCB /* AppleHealthSetupSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 411DC4DB9EA56090D34FD6B8 /* AppleHealthSetupSheet.swift */; };
+		E2B826D628CB5894110DB60C /* OpenMotraAISettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F0DB740D324D5924D597C1A /* OpenMotraAISettingsView.swift */; };
+		E6267AC9F4C1611640A0AC58 /* OpenKineticCore in Frameworks */ = {isa = PBXBuildFile; productRef = D4AC7DFE07C72AAB22A56BE2 /* OpenKineticCore */; };
+		E66E7C1431454A5D5B63C6EC /* WorkoutDetailCharts.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3E61956091DCA411A49FFE9 /* WorkoutDetailCharts.swift */; };
+		E8668A853F492BC165416426 /* OpenKineticCore in Frameworks */ = {isa = PBXBuildFile; productRef = 13A0C3D7C6E7BD28E21044A2 /* OpenKineticCore */; };
+		E94E8CF45D3C53341633D340 /* LabeledIMUTraceStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B4D5CAA620F0F907F59C738 /* LabeledIMUTraceStore.swift */; };
+		ED32716C4CFDC40B1DBF0724 /* ExerciseMediaLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3CE47E82A1040971FBE6E56 /* ExerciseMediaLibrary.swift */; };
+		F296FBC78DE0DB6B66B3EBD1 /* ActiveWorkoutSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EBBF34D88FB73D42BBE9E0E /* ActiveWorkoutSheets.swift */; };
+		F431D2957F23DE39DD3581F4 /* WorkoutFeedCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4F1622B4B11E48BBBE4EDD9 /* WorkoutFeedCard.swift */; };
+		F61DA56CFC3BE4B7235A5A2F /* MuscleRadarCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B010CADCEBD06F13CA3077E2 /* MuscleRadarCard.swift */; };
+		F6E8517E75BB734FC1DD9EE3 /* OpenExerciseClassifier.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = 050C83104C5746BD50D7B55E /* OpenExerciseClassifier.mlpackage */; };
+		FD6464AE7D8F1E170035923B /* OpenMotraActionButtonIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6619E30BF4ED7CC2EE536F06 /* OpenMotraActionButtonIntents.swift */; };
+		FE9D07DC65778C3D6145C523 /* OpenMotraWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = CF55130F3042C4FB45F47FF8 /* OpenMotraWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6A191B24FC5EA838A6849EDD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4A6F27D01CFCBCC4E78BA411 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1E6EE11AA05D8B0EA3E3F023;
+			remoteInfo = OpenMotraWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CDF21FAF910BFB98E9F61393 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				FE9D07DC65778C3D6145C523 /* OpenMotraWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		050C83104C5746BD50D7B55E /* OpenExerciseClassifier.mlpackage */ = {isa = PBXFileReference; path = OpenExerciseClassifier.mlpackage; sourceTree = "<group>"; };
+		0715CB1C626772E0EB190B32 /* PerceivedExertionSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerceivedExertionSheet.swift; sourceTree = "<group>"; };
+		0B5886B5E2A1DCD4CA91B41D /* AppState+HealthKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppState+HealthKit.swift"; sourceTree = "<group>"; };
+		10215FC0DF5ADE4890E3FDEF /* SampleWorkoutFixtures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleWorkoutFixtures.swift; sourceTree = "<group>"; };
+		1225C6BFAD560AE854DA3AB3 /* TemplateEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateEditorSheet.swift; sourceTree = "<group>"; };
+		126B4EF5DAF121B1BF76CD63 /* WorkoutTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutTabView.swift; sourceTree = "<group>"; };
+		12B3332F7F6DC4DCCE8B7C7F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		12E2DEAF0D4D62BF4A80E360 /* WatchActionButtonIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchActionButtonIntents.swift; sourceTree = "<group>"; };
+		144B12FE8E6F0AFDBBCFAD07 /* ActiveWorkoutComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveWorkoutComponents.swift; sourceTree = "<group>"; };
+		186663A7FC81B150F6F114DE /* MotraGlassChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotraGlassChrome.swift; sourceTree = "<group>"; };
+		1B3800260D4788BE4E2A4BE4 /* ExerciseTrendsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseTrendsSheet.swift; sourceTree = "<group>"; };
+		22F4B7A705EDA0F34ED76CD1 /* RecoveryReadinessView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoveryReadinessView.swift; sourceTree = "<group>"; };
+		2810C367495ABB796219F67E /* OpenRepCounter.mlpackage */ = {isa = PBXFileReference; path = OpenRepCounter.mlpackage; sourceTree = "<group>"; };
+		294DFDB4DF749A67ED958488 /* ExerciseDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseDetailSheet.swift; sourceTree = "<group>"; };
+		2AFA7216EFB99E96B81954BC /* MyWeekCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyWeekCard.swift; sourceTree = "<group>"; };
+		2B4D5CAA620F0F907F59C738 /* LabeledIMUTraceStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabeledIMUTraceStore.swift; sourceTree = "<group>"; };
+		33B8F452169D3C2810085C3A /* WorkoutDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutDetailSheet.swift; sourceTree = "<group>"; };
+		38DAFEBB63AE84BDC08E5EB1 /* TrendsInsightsSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendsInsightsSection.swift; sourceTree = "<group>"; };
+		39EC3A4543D7701A25F3DD35 /* GymAndCustomExerciseSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymAndCustomExerciseSheets.swift; sourceTree = "<group>"; };
+		4021929C513785ABE74971E7 /* WatchLauncherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchLauncherView.swift; sourceTree = "<group>"; };
+		411DC4DB9EA56090D34FD6B8 /* AppleHealthSetupSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleHealthSetupSheet.swift; sourceTree = "<group>"; };
+		4479E9D9E383E7AF2579A8C0 /* OpenMotraKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = OpenMotraKit; path = Packages/OpenMotraKit; sourceTree = SOURCE_ROOT; };
+		4EBBF34D88FB73D42BBE9E0E /* ActiveWorkoutSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveWorkoutSheets.swift; sourceTree = "<group>"; };
+		4F147DA0D3C71441772C3EBC /* TrendsTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendsTabView.swift; sourceTree = "<group>"; };
+		5C8C4E3A370857E9CD79D9FF /* YouAccountTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YouAccountTabView.swift; sourceTree = "<group>"; };
+		5CA5EAB7BC5B8E1BEA310939 /* FeedTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedTabView.swift; sourceTree = "<group>"; };
+		5DDFBA69A7C29D098B169356 /* ActiveWorkoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveWorkoutView.swift; sourceTree = "<group>"; };
+		5F86F1E52EECC0D24C534FC8 /* WatchMotionWorkoutManager+Sync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WatchMotionWorkoutManager+Sync.swift"; sourceTree = "<group>"; };
+		5FB2BE10BB96B76EA30899DC /* WatchPhoneSyncClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchPhoneSyncClient.swift; sourceTree = "<group>"; };
+		61186B2B1DE894154ABFAE21 /* FitnessProfileSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessProfileSheet.swift; sourceTree = "<group>"; };
+		6619E30BF4ED7CC2EE536F06 /* OpenMotraActionButtonIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenMotraActionButtonIntents.swift; sourceTree = "<group>"; };
+		691EE8014123B34E452BAF0D /* WatchEffortAndSummarySheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchEffortAndSummarySheets.swift; sourceTree = "<group>"; };
+		6DE6A78A592183F2BDF44D4D /* SavedTemplatesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedTemplatesView.swift; sourceTree = "<group>"; };
+		6E7A4E4DA61271452E9E3B3E /* AppState+WatchLiveSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppState+WatchLiveSync.swift"; sourceTree = "<group>"; };
+		6F0DB740D324D5924D597C1A /* OpenMotraAISettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenMotraAISettingsView.swift; sourceTree = "<group>"; };
+		7765700A3E30B9887880AE9D /* WatchRestTimerController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchRestTimerController.swift; sourceTree = "<group>"; };
+		79B00699763E4C462EB37BC9 /* ExerciseKinematicPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseKinematicPlayer.swift; sourceTree = "<group>"; };
+		7A575927A368AAED996FCEAB /* WatchHealthWorkoutController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchHealthWorkoutController.swift; sourceTree = "<group>"; };
+		7D258A65A14E4A7F3E5DAE75 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+		7E4966EAEAA7905886450B45 /* DataPortabilitySettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataPortabilitySettingsView.swift; sourceTree = "<group>"; };
+		80147584D9DA154258310473 /* WatchMotionWorkoutManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchMotionWorkoutManager.swift; sourceTree = "<group>"; };
+		845C0F241797AC1F8C9268C6 /* WatchDebugHarness.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchDebugHarness.swift; sourceTree = "<group>"; };
+		8519841F2E34E9E3B9C975BD /* HealthKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitManager.swift; sourceTree = "<group>"; };
+		862317A6B0FA0AA397754B31 /* CalendarHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarHistoryView.swift; sourceTree = "<group>"; };
+		8E5501E75337C772E5028C3C /* WorkoutSummarySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutSummarySheet.swift; sourceTree = "<group>"; };
+		93F5E682336C16F1D65CE45E /* DevicesAndSensorsSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevicesAndSensorsSettingsView.swift; sourceTree = "<group>"; };
+		95F399B8D9D62D608D85A0BD /* OpenMotraIOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenMotraIOSApp.swift; sourceTree = "<group>"; };
+		962FC5D9DA7097C796675C37 /* GymsAndCustomExercisesViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymsAndCustomExercisesViews.swift; sourceTree = "<group>"; };
+		993669773E40DEC490565BD2 /* SettingsRootSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsRootSheet.swift; sourceTree = "<group>"; };
+		9ED5BCDC9FF443B445E3C886 /* WatchActiveWorkoutPager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchActiveWorkoutPager.swift; sourceTree = "<group>"; };
+		A4F1622B4B11E48BBBE4EDD9 /* WorkoutFeedCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutFeedCard.swift; sourceTree = "<group>"; };
+		AA8F3C9D7ECE28831030C8DB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		ABEE50D0CF4186834DB648F3 /* WatchIMUSensorPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchIMUSensorPipeline.swift; sourceTree = "<group>"; };
+		B010CADCEBD06F13CA3077E2 /* MuscleRadarCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuscleRadarCard.swift; sourceTree = "<group>"; };
+		B1FDAA8B7220C217E3F1D068 /* AnatomicalBodyGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnatomicalBodyGeometry.swift; sourceTree = "<group>"; };
+		B3CE47E82A1040971FBE6E56 /* ExerciseMediaLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseMediaLibrary.swift; sourceTree = "<group>"; };
+		B8DB2404ADA4B0FBDCB9A76A /* IOSDebugHarness.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSDebugHarness.swift; sourceTree = "<group>"; };
+		B979D7EC8034DFAC8F2FAAF4 /* GenerateWorkoutSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenerateWorkoutSheet.swift; sourceTree = "<group>"; };
+		B9C23386DF71A44E76B3D711 /* AppState+ActiveWorkout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppState+ActiveWorkout.swift"; sourceTree = "<group>"; };
+		C00D8D4D742C9694E4723DD3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C9345A81A6B9B036843D57B2 /* AppState+Portability.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppState+Portability.swift"; sourceTree = "<group>"; };
+		CA72F707FA961EE2CC6B123A /* RestAudioFeedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestAudioFeedback.swift; sourceTree = "<group>"; };
+		CCBC0C4DB7C5F100C30C65BC /* MotraExerciseCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotraExerciseCard.swift; sourceTree = "<group>"; };
+		CF55130F3042C4FB45F47FF8 /* OpenMotraWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenMotraWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D106BEA1913DC0E397089EA7 /* WatchRestHistogramView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchRestHistogramView.swift; sourceTree = "<group>"; };
+		D240A3FFF526BE42D144208D /* WatchSyncCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSyncCoordinator.swift; sourceTree = "<group>"; };
+		D69780C64712CDF1F367E097 /* WatchWorkoutSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchWorkoutSheets.swift; sourceTree = "<group>"; };
+		D72B7D4B16CC51A5AF80848B /* PlateCalculatorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlateCalculatorSheet.swift; sourceTree = "<group>"; };
+		DB483EB25F8C852D3C3B8B13 /* MotraTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotraTheme.swift; sourceTree = "<group>"; };
+		DFBAE0E1F438647C0C038087 /* WorkoutSettingsSubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutSettingsSubView.swift; sourceTree = "<group>"; };
+		E04B77B30EBCC66BFD154F61 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E16210330FED8BE24DEB17DF /* OpenMotraIOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = OpenMotraIOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E2476A2454C544F1944FFECB /* OpenMotraWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenMotraWatchApp.swift; sourceTree = "<group>"; };
+		EA8E5672FC906EA22F746111 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		EC752B90BF3631260C23ED75 /* AnatomicalBodyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnatomicalBodyView.swift; sourceTree = "<group>"; };
+		F3E61956091DCA411A49FFE9 /* WorkoutDetailCharts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutDetailCharts.swift; sourceTree = "<group>"; };
+		F4208283AFB1C1AD9BAA55FE /* ExerciseBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseBrowserView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		12FB4F18A850436ED40F8522 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6BE2DD96079D76FC61AE5F27 /* WearableBridge in Frameworks */,
+				E6267AC9F4C1611640A0AC58 /* OpenKineticCore in Frameworks */,
+				80170B3DF875CD749763227C /* OpenMotraDomain in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2142B8FF8AF3B13944B5929F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				578EDFD395D97ECA3828AF3B /* WearableBridge in Frameworks */,
+				E8668A853F492BC165416426 /* OpenKineticCore in Frameworks */,
+				43BFCC2F3135A5E0415E843E /* OpenMotraDomain in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		13FF549A0645153EC21F4C7D /* Exercises */ = {
+			isa = PBXGroup;
+			children = (
+				F4208283AFB1C1AD9BAA55FE /* ExerciseBrowserView.swift */,
+				294DFDB4DF749A67ED958488 /* ExerciseDetailSheet.swift */,
+				1B3800260D4788BE4E2A4BE4 /* ExerciseTrendsSheet.swift */,
+			);
+			path = Exercises;
+			sourceTree = "<group>";
+		};
+		38342F747A403335651EF106 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				7D258A65A14E4A7F3E5DAE75 /* Signing.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		3877A47885D07B3C47BDECEC /* Account */ = {
+			isa = PBXGroup;
+			children = (
+				862317A6B0FA0AA397754B31 /* CalendarHistoryView.swift */,
+				962FC5D9DA7097C796675C37 /* GymsAndCustomExercisesViews.swift */,
+				5C8C4E3A370857E9CD79D9FF /* YouAccountTabView.swift */,
+			);
+			path = Account;
+			sourceTree = "<group>";
+		};
+		40F5738D335EC66C132D948A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				144B12FE8E6F0AFDBBCFAD07 /* ActiveWorkoutComponents.swift */,
+				4EBBF34D88FB73D42BBE9E0E /* ActiveWorkoutSheets.swift */,
+				5DDFBA69A7C29D098B169356 /* ActiveWorkoutView.swift */,
+				B1FDAA8B7220C217E3F1D068 /* AnatomicalBodyGeometry.swift */,
+				EC752B90BF3631260C23ED75 /* AnatomicalBodyView.swift */,
+				411DC4DB9EA56090D34FD6B8 /* AppleHealthSetupSheet.swift */,
+				79B00699763E4C462EB37BC9 /* ExerciseKinematicPlayer.swift */,
+				39EC3A4543D7701A25F3DD35 /* GymAndCustomExerciseSheets.swift */,
+				CCBC0C4DB7C5F100C30C65BC /* MotraExerciseCard.swift */,
+				0715CB1C626772E0EB190B32 /* PerceivedExertionSheet.swift */,
+				D72B7D4B16CC51A5AF80848B /* PlateCalculatorSheet.swift */,
+				1225C6BFAD560AE854DA3AB3 /* TemplateEditorSheet.swift */,
+				33B8F452169D3C2810085C3A /* WorkoutDetailSheet.swift */,
+				8E5501E75337C772E5028C3C /* WorkoutSummarySheet.swift */,
+				3877A47885D07B3C47BDECEC /* Account */,
+				83ACD93E2CC7ED8BEEA56971 /* Charts */,
+				13FF549A0645153EC21F4C7D /* Exercises */,
+				B67E733E8B0684587E7C6F7A /* Feed */,
+				C06CE8B7CDF608106F8909C9 /* Recovery */,
+				64DB3FC6369754BA41B16860 /* Settings */,
+				74479103CF9762B83B20E9B0 /* Trends */,
+				D12B327B905933330F6D7190 /* Workout */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4248F0ECA1B4D7266D2D2607 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				050C83104C5746BD50D7B55E /* OpenExerciseClassifier.mlpackage */,
+				2810C367495ABB796219F67E /* OpenRepCounter.mlpackage */,
+			);
+			name = Models;
+			path = Apps/SharedResources/Models;
+			sourceTree = "<group>";
+		};
+		5A62D92831FC703FDD67265A /* Debug */ = {
+			isa = PBXGroup;
+			children = (
+				B8DB2404ADA4B0FBDCB9A76A /* IOSDebugHarness.swift */,
+			);
+			path = Debug;
+			sourceTree = "<group>";
+		};
+		5E4A2EED30C63B27E1223337 /* State */ = {
+			isa = PBXGroup;
+			children = (
+				EA8E5672FC906EA22F746111 /* AppState.swift */,
+				B9C23386DF71A44E76B3D711 /* AppState+ActiveWorkout.swift */,
+				0B5886B5E2A1DCD4CA91B41D /* AppState+HealthKit.swift */,
+				C9345A81A6B9B036843D57B2 /* AppState+Portability.swift */,
+				6E7A4E4DA61271452E9E3B3E /* AppState+WatchLiveSync.swift */,
+				10215FC0DF5ADE4890E3FDEF /* SampleWorkoutFixtures.swift */,
+			);
+			path = State;
+			sourceTree = "<group>";
+		};
+		64DB3FC6369754BA41B16860 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				7E4966EAEAA7905886450B45 /* DataPortabilitySettingsView.swift */,
+				93F5E682336C16F1D65CE45E /* DevicesAndSensorsSettingsView.swift */,
+				61186B2B1DE894154ABFAE21 /* FitnessProfileSheet.swift */,
+				6F0DB740D324D5924D597C1A /* OpenMotraAISettingsView.swift */,
+				993669773E40DEC490565BD2 /* SettingsRootSheet.swift */,
+				DFBAE0E1F438647C0C038087 /* WorkoutSettingsSubView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		6CFDF19BD28A2F7CB4941EAA /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B3CE47E82A1040971FBE6E56 /* ExerciseMediaLibrary.swift */,
+				8519841F2E34E9E3B9C975BD /* HealthKitManager.swift */,
+				2B4D5CAA620F0F907F59C738 /* LabeledIMUTraceStore.swift */,
+				CA72F707FA961EE2CC6B123A /* RestAudioFeedback.swift */,
+				D240A3FFF526BE42D144208D /* WatchSyncCoordinator.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		74479103CF9762B83B20E9B0 /* Trends */ = {
+			isa = PBXGroup;
+			children = (
+				B010CADCEBD06F13CA3077E2 /* MuscleRadarCard.swift */,
+				38DAFEBB63AE84BDC08E5EB1 /* TrendsInsightsSection.swift */,
+				4F147DA0D3C71441772C3EBC /* TrendsTabView.swift */,
+			);
+			path = Trends;
+			sourceTree = "<group>";
+		};
+		7B12AD7AF1CCE8DB6378B976 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E16210330FED8BE24DEB17DF /* OpenMotraIOS.app */,
+				CF55130F3042C4FB45F47FF8 /* OpenMotraWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7FEFC8E084672B3552C268FB /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				186663A7FC81B150F6F114DE /* MotraGlassChrome.swift */,
+				DB483EB25F8C852D3C3B8B13 /* MotraTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		83ACD93E2CC7ED8BEEA56971 /* Charts */ = {
+			isa = PBXGroup;
+			children = (
+				F3E61956091DCA411A49FFE9 /* WorkoutDetailCharts.swift */,
+			);
+			path = Charts;
+			sourceTree = "<group>";
+		};
+		866EEAD663E32034378D6DA2 = {
+			isa = PBXGroup;
+			children = (
+				38342F747A403335651EF106 /* Config */,
+				4248F0ECA1B4D7266D2D2607 /* Models */,
+				ED62AE9C16BBCB8F1440DC3D /* OpenMotraIOS */,
+				F5BDC49E873D741EC340D1FC /* OpenMotraWatch */,
+				EC2ACD0BC34E06C550CE1DDE /* Packages */,
+				7B12AD7AF1CCE8DB6378B976 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AF4E4AE619341D1771B6374C /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				6619E30BF4ED7CC2EE536F06 /* OpenMotraActionButtonIntents.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		B67E733E8B0684587E7C6F7A /* Feed */ = {
+			isa = PBXGroup;
+			children = (
+				5CA5EAB7BC5B8E1BEA310939 /* FeedTabView.swift */,
+				A4F1622B4B11E48BBBE4EDD9 /* WorkoutFeedCard.swift */,
+			);
+			path = Feed;
+			sourceTree = "<group>";
+		};
+		C06CE8B7CDF608106F8909C9 /* Recovery */ = {
+			isa = PBXGroup;
+			children = (
+				22F4B7A705EDA0F34ED76CD1 /* RecoveryReadinessView.swift */,
+			);
+			path = Recovery;
+			sourceTree = "<group>";
+		};
+		D12B327B905933330F6D7190 /* Workout */ = {
+			isa = PBXGroup;
+			children = (
+				B979D7EC8034DFAC8F2FAAF4 /* GenerateWorkoutSheet.swift */,
+				2AFA7216EFB99E96B81954BC /* MyWeekCard.swift */,
+				6DE6A78A592183F2BDF44D4D /* SavedTemplatesView.swift */,
+				126B4EF5DAF121B1BF76CD63 /* WorkoutTabView.swift */,
+			);
+			path = Workout;
+			sourceTree = "<group>";
+		};
+		EC2ACD0BC34E06C550CE1DDE /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				4479E9D9E383E7AF2579A8C0 /* OpenMotraKit */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		ED62AE9C16BBCB8F1440DC3D /* OpenMotraIOS */ = {
+			isa = PBXGroup;
+			children = (
+				C00D8D4D742C9694E4723DD3 /* Assets.xcassets */,
+				AA8F3C9D7ECE28831030C8DB /* Info.plist */,
+				95F399B8D9D62D608D85A0BD /* OpenMotraIOSApp.swift */,
+				5A62D92831FC703FDD67265A /* Debug */,
+				AF4E4AE619341D1771B6374C /* Intents */,
+				6CFDF19BD28A2F7CB4941EAA /* Services */,
+				5E4A2EED30C63B27E1223337 /* State */,
+				7FEFC8E084672B3552C268FB /* Theme */,
+				40F5738D335EC66C132D948A /* Views */,
+			);
+			name = OpenMotraIOS;
+			path = Apps/OpenMotraIOS;
+			sourceTree = "<group>";
+		};
+		F5BDC49E873D741EC340D1FC /* OpenMotraWatch */ = {
+			isa = PBXGroup;
+			children = (
+				E04B77B30EBCC66BFD154F61 /* Assets.xcassets */,
+				12B3332F7F6DC4DCCE8B7C7F /* Info.plist */,
+				E2476A2454C544F1944FFECB /* OpenMotraWatchApp.swift */,
+				12E2DEAF0D4D62BF4A80E360 /* WatchActionButtonIntents.swift */,
+				9ED5BCDC9FF443B445E3C886 /* WatchActiveWorkoutPager.swift */,
+				845C0F241797AC1F8C9268C6 /* WatchDebugHarness.swift */,
+				691EE8014123B34E452BAF0D /* WatchEffortAndSummarySheets.swift */,
+				7A575927A368AAED996FCEAB /* WatchHealthWorkoutController.swift */,
+				ABEE50D0CF4186834DB648F3 /* WatchIMUSensorPipeline.swift */,
+				4021929C513785ABE74971E7 /* WatchLauncherView.swift */,
+				80147584D9DA154258310473 /* WatchMotionWorkoutManager.swift */,
+				5F86F1E52EECC0D24C534FC8 /* WatchMotionWorkoutManager+Sync.swift */,
+				5FB2BE10BB96B76EA30899DC /* WatchPhoneSyncClient.swift */,
+				D106BEA1913DC0E397089EA7 /* WatchRestHistogramView.swift */,
+				7765700A3E30B9887880AE9D /* WatchRestTimerController.swift */,
+				D69780C64712CDF1F367E097 /* WatchWorkoutSheets.swift */,
+			);
+			name = OpenMotraWatch;
+			path = Apps/OpenMotraWatch;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1E6EE11AA05D8B0EA3E3F023 /* OpenMotraWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4C66B7C0435CBA52B590ABF9 /* Build configuration list for PBXNativeTarget "OpenMotraWatch" */;
+			buildPhases = (
+				9101E87CF03AB5C74BF8CFF2 /* Sources */,
+				ABC753B3C78C0CCB78AD409B /* Resources */,
+				2142B8FF8AF3B13944B5929F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OpenMotraWatch;
+			packageProductDependencies = (
+				6BFB61972E32DCAD74C9A093 /* WearableBridge */,
+				13A0C3D7C6E7BD28E21044A2 /* OpenKineticCore */,
+				595C38D43D631BD95D9DF466 /* OpenMotraDomain */,
+			);
+			productName = OpenMotraWatch;
+			productReference = CF55130F3042C4FB45F47FF8 /* OpenMotraWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E244451608A9F9889CCC8A1E /* OpenMotraIOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1DFBAEF31D7C97F89F001ED5 /* Build configuration list for PBXNativeTarget "OpenMotraIOS" */;
+			buildPhases = (
+				1574B203F04FFDFDAEAEAD53 /* Sources */,
+				9A9FA169FACA7F3F9C67AE2B /* Resources */,
+				12FB4F18A850436ED40F8522 /* Frameworks */,
+				CDF21FAF910BFB98E9F61393 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F9BA77120C0042AAE96D5FCC /* PBXTargetDependency */,
+			);
+			name = OpenMotraIOS;
+			packageProductDependencies = (
+				AA7AFC13008872B18D0D3A48 /* WearableBridge */,
+				D4AC7DFE07C72AAB22A56BE2 /* OpenKineticCore */,
+				E9B60DFBF0815858E946C3FD /* OpenMotraDomain */,
+			);
+			productName = OpenMotraIOS;
+			productReference = E16210330FED8BE24DEB17DF /* OpenMotraIOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4A6F27D01CFCBCC4E78BA411 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					1E6EE11AA05D8B0EA3E3F023 = {
+						DevelopmentTeam = "$(OPENMOTRA_TEAM_ID)";
+						ProvisioningStyle = Automatic;
+					};
+					E244451608A9F9889CCC8A1E = {
+						DevelopmentTeam = "$(OPENMOTRA_TEAM_ID)";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D66CB466F370E0D5FB376975 /* Build configuration list for PBXProject "OpenMotra" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 866EEAD663E32034378D6DA2;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A438303A888F605617BB4891 /* XCLocalSwiftPackageReference "Packages/OpenMotraKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7B12AD7AF1CCE8DB6378B976 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E244451608A9F9889CCC8A1E /* OpenMotraIOS */,
+				1E6EE11AA05D8B0EA3E3F023 /* OpenMotraWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9A9FA169FACA7F3F9C67AE2B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				753C94CE5D9AC3BB994AB24E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ABC753B3C78C0CCB78AD409B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D1DF7554B0376A9D53F5F15 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1574B203F04FFDFDAEAEAD53 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9DEBB9C86C01763C82F79F69 /* ActiveWorkoutComponents.swift in Sources */,
+				F296FBC78DE0DB6B66B3EBD1 /* ActiveWorkoutSheets.swift in Sources */,
+				DBC7892EF6A89806CC9A5F21 /* ActiveWorkoutView.swift in Sources */,
+				26DBAD4B2B98E205214195D3 /* AnatomicalBodyGeometry.swift in Sources */,
+				7720EA6EC553BD44A4EC01C7 /* AnatomicalBodyView.swift in Sources */,
+				861697541E203FC594F7FAB8 /* AppState+ActiveWorkout.swift in Sources */,
+				3543B24460C99F6EA26C583B /* AppState+HealthKit.swift in Sources */,
+				3723721A29115AD34639A362 /* AppState+Portability.swift in Sources */,
+				894944151656C03A422C61F5 /* AppState+WatchLiveSync.swift in Sources */,
+				42A00B67E3530F06037ACA66 /* AppState.swift in Sources */,
+				E0CD95BE50B7B13EFDA48FCB /* AppleHealthSetupSheet.swift in Sources */,
+				A9301113B9611D8A85DB4DAD /* CalendarHistoryView.swift in Sources */,
+				3F4F58BD589F5CF9A98A6CB4 /* DataPortabilitySettingsView.swift in Sources */,
+				300B363F74FDD3CE4279331A /* DevicesAndSensorsSettingsView.swift in Sources */,
+				9798B25A05B2261D5F3D07C8 /* ExerciseBrowserView.swift in Sources */,
+				0B781AC180E44887706CE8F4 /* ExerciseDetailSheet.swift in Sources */,
+				7F6EEEF1AD8325BC6529DBAB /* ExerciseKinematicPlayer.swift in Sources */,
+				ED32716C4CFDC40B1DBF0724 /* ExerciseMediaLibrary.swift in Sources */,
+				4DDCBB620CFCA1167EBCAD32 /* ExerciseTrendsSheet.swift in Sources */,
+				18DD0D8F674AC4D269F54D57 /* FeedTabView.swift in Sources */,
+				8EA1291FE5596273DB9D4BEE /* FitnessProfileSheet.swift in Sources */,
+				454F81D3ECE8EDF58C6B2BEF /* GenerateWorkoutSheet.swift in Sources */,
+				3573D42B99A0EE0E40437B47 /* GymAndCustomExerciseSheets.swift in Sources */,
+				BE3B0F00B564BA3C72C1968E /* GymsAndCustomExercisesViews.swift in Sources */,
+				C7620C01872494A9EA9D7AD1 /* HealthKitManager.swift in Sources */,
+				629DA35D2B81467D090B4AA6 /* IOSDebugHarness.swift in Sources */,
+				E94E8CF45D3C53341633D340 /* LabeledIMUTraceStore.swift in Sources */,
+				188D1AD50A13087BF151CC93 /* MotraExerciseCard.swift in Sources */,
+				5C659401637EFCABC4BD52BF /* MotraGlassChrome.swift in Sources */,
+				A891A9034F456B6D2B719CE1 /* MotraTheme.swift in Sources */,
+				F61DA56CFC3BE4B7235A5A2F /* MuscleRadarCard.swift in Sources */,
+				6A715A65A79777775C6C930C /* MyWeekCard.swift in Sources */,
+				CA5CC23926F41123BB1E667B /* OpenExerciseClassifier.mlpackage in Sources */,
+				E2B826D628CB5894110DB60C /* OpenMotraAISettingsView.swift in Sources */,
+				FD6464AE7D8F1E170035923B /* OpenMotraActionButtonIntents.swift in Sources */,
+				77395F8E31EBC7D951FA5FEB /* OpenMotraIOSApp.swift in Sources */,
+				484AE6E91D155F22DA3D7507 /* OpenRepCounter.mlpackage in Sources */,
+				3CA39ED2699976448498279E /* PerceivedExertionSheet.swift in Sources */,
+				24BB50ED7A9F3B6702A6EDC9 /* PlateCalculatorSheet.swift in Sources */,
+				5550561BCEDA2010BE410750 /* RecoveryReadinessView.swift in Sources */,
+				A62819023E74587AB249F8A0 /* RestAudioFeedback.swift in Sources */,
+				31762429C3458E3BF0D5E9F0 /* SampleWorkoutFixtures.swift in Sources */,
+				74D5EA4A1765C0BF749CDE8D /* SavedTemplatesView.swift in Sources */,
+				7A162A111196DAF36D571719 /* SettingsRootSheet.swift in Sources */,
+				AC2A150CC4B6B0724154E850 /* TemplateEditorSheet.swift in Sources */,
+				8DF03FE70F010CEB4BA3B2D9 /* TrendsInsightsSection.swift in Sources */,
+				7BEA14E305CD800B0210E9AF /* TrendsTabView.swift in Sources */,
+				61F5E92D8368B684CEA3C4E1 /* WatchSyncCoordinator.swift in Sources */,
+				E66E7C1431454A5D5B63C6EC /* WorkoutDetailCharts.swift in Sources */,
+				5F6920B60B868F175233E05C /* WorkoutDetailSheet.swift in Sources */,
+				F431D2957F23DE39DD3581F4 /* WorkoutFeedCard.swift in Sources */,
+				48D2117F2BFA2052561AB2A5 /* WorkoutSettingsSubView.swift in Sources */,
+				5E2D3044175D645DD123BD09 /* WorkoutSummarySheet.swift in Sources */,
+				B88F00A36087579BB67C0949 /* WorkoutTabView.swift in Sources */,
+				CC1EEE284AC98209C62724E9 /* YouAccountTabView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9101E87CF03AB5C74BF8CFF2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6E8517E75BB734FC1DD9EE3 /* OpenExerciseClassifier.mlpackage in Sources */,
+				24EC803C90E14FF53836E9FA /* OpenMotraWatchApp.swift in Sources */,
+				079403AC53798FACB1759F7A /* OpenRepCounter.mlpackage in Sources */,
+				BB4CDCBEC1AF0B84BD31487F /* WatchActionButtonIntents.swift in Sources */,
+				D78F35E50608019236CE5192 /* WatchActiveWorkoutPager.swift in Sources */,
+				D0FD73271E633E078693718F /* WatchDebugHarness.swift in Sources */,
+				6BC8B6BBF2914E2616E56B9B /* WatchEffortAndSummarySheets.swift in Sources */,
+				950F82988F66AB6754677364 /* WatchHealthWorkoutController.swift in Sources */,
+				A4EEB4B6D01D0136DAE89193 /* WatchIMUSensorPipeline.swift in Sources */,
+				7555A776AB68C15A5F4741CC /* WatchLauncherView.swift in Sources */,
+				A25C3458A303ABBA689E9846 /* WatchMotionWorkoutManager+Sync.swift in Sources */,
+				2DFF091D385E113E5FFFB5B6 /* WatchMotionWorkoutManager.swift in Sources */,
+				26255716B64677C71D6C4A48 /* WatchPhoneSyncClient.swift in Sources */,
+				D2192FC0E86E566832B041D7 /* WatchRestHistogramView.swift in Sources */,
+				3DCD5ED71E3E33E77103B430 /* WatchRestTimerController.swift in Sources */,
+				77F8282CA5B15681A64D7EFB /* WatchWorkoutSheets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F9BA77120C0042AAE96D5FCC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1E6EE11AA05D8B0EA3E3F023 /* OpenMotraWatch */;
+			targetProxy = 6A191B24FC5EA838A6849EDD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		150FC3368978B30837384868 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7D258A65A14E4A7F3E5DAE75 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "$(OPENMOTRA_TEAM_ID)";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		2279CB39305CA24FA9DF1C3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7D258A65A14E4A7F3E5DAE75 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "$(OPENMOTRA_TEAM_ID)";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		316FE3A0F6889C2BCD407D77 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Apps/OpenMotraIOS/OpenMotraIOS.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Apps/OpenMotraIOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(OPENMOTRA_IOS_BUNDLE_ID)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) HEALTHKIT_ENTITLED";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4725369855BBD048FE5D87F7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Apps/OpenMotraIOS/OpenMotraIOS.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Apps/OpenMotraIOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(OPENMOTRA_IOS_BUNDLE_ID)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) HEALTHKIT_ENTITLED";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6AF9AA4B8696EE6DDE14CC65 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Apps/OpenMotraWatch/OpenMotraWatch.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Apps/OpenMotraWatch/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(OPENMOTRA_WATCH_BUNDLE_ID)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) HEALTHKIT_ENTITLED";
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		AE85864DBDF82D3A4431142D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Apps/OpenMotraWatch/OpenMotraWatch.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Apps/OpenMotraWatch/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(OPENMOTRA_WATCH_BUNDLE_ID)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) HEALTHKIT_ENTITLED";
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1DFBAEF31D7C97F89F001ED5 /* Build configuration list for PBXNativeTarget "OpenMotraIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4725369855BBD048FE5D87F7 /* Debug */,
+				316FE3A0F6889C2BCD407D77 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4C66B7C0435CBA52B590ABF9 /* Build configuration list for PBXNativeTarget "OpenMotraWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AE85864DBDF82D3A4431142D /* Debug */,
+				6AF9AA4B8696EE6DDE14CC65 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D66CB466F370E0D5FB376975 /* Build configuration list for PBXProject "OpenMotra" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				150FC3368978B30837384868 /* Debug */,
+				2279CB39305CA24FA9DF1C3C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A438303A888F605617BB4891 /* XCLocalSwiftPackageReference "Packages/OpenMotraKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/OpenMotraKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		13A0C3D7C6E7BD28E21044A2 /* OpenKineticCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OpenKineticCore;
+		};
+		595C38D43D631BD95D9DF466 /* OpenMotraDomain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OpenMotraDomain;
+		};
+		6BFB61972E32DCAD74C9A093 /* WearableBridge */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WearableBridge;
+		};
+		AA7AFC13008872B18D0D3A48 /* WearableBridge */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WearableBridge;
+		};
+		D4AC7DFE07C72AAB22A56BE2 /* OpenKineticCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OpenKineticCore;
+		};
+		E9B60DFBF0815858E946C3FD /* OpenMotraDomain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OpenMotraDomain;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 4A6F27D01CFCBCC4E78BA411 /* Project object */;
+}

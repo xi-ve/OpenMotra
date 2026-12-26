@@ -1,0 +1,10 @@
+# Keep all local datasets and intermediate caches ignored within ml-pipeline/
+data/
+artifacts/
+models_v4/
+*.npz
+*.pt
+*.onnx
+*.onnx.data
+__pycache__/
+.pytest_cache/
